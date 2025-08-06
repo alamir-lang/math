@@ -1,0 +1,50 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Calculator</title>
+
+    <meta name="google-site-verification"
+  
+   content="K4DDdLoJP6PTCo71dmTLfcVlrws2239SSsHrtjCIYZs" />
+   
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Advanced Calculator</h1>
+    
+    <div class="mode-toggle">
+      <label>Dark Mode:</label>
+      <input type="checkbox" id="themeToggle" onchange="toggleTheme()" />
+    </div>
+
+    <div class="calculator">
+      <input type="text" id="val1" placeholder="Enter first number" />
+      <select id="operation">
+        <option value="+">Add</option>
+        <option value="-">Subtract</option>
+        <option value="*">Multiply</option>
+        <option value="/">Divide</option>
+        <option value="^">Power</option>
+        <option value="sqrt">Square Root </option>
+        <option value="%">Percentage</option>
+      </select>
+      <input type="text" id="val2" placeholder="Enter second number" />
+      <div class="buttons">
+        <button onclick="calculate()">Calculate</button>
+        <button onclick="clearFields()">Clear</button>
+      </div>
+    </div>
+
+    <p id="result"></p>
+ <div class="history">
+      <h3>Calculation History</h3>
+      <ul id="historyList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

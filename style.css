@@ -1,0 +1,75 @@
+:root {
+  --bg-color: #f0f0f0;
+  --text-color: #000;
+  --button-bg: #007bff;
+  --button-hover-bg: #0056b3;
+  --container-bg: #fff;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --button-bg: #4444ff;
+  --button-hover-bg: #1515cb;
+  --container-bg: #1e1e1e;
+  background-color: #007bff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition:  0.3s ease, color 0.3s ease;
+  background-color: rgb(158, 158, 255);
+}
+
+.container {
+  background: var(--container-bg);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  width: 320px;
+}
+
+input, select, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: var(--button-bg);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--button-hover-bg);
+}
+
+:root {
+  --bg-color: #f0f0f0;
+  --text-color: #000;
+  --button-bg: #007bff;
+  --button-hover-bg: #0056b3;
+  --container-bg: #fff;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --button-bg: #4444ff;
+  --button-hover-bg: #1515cb;
+  --container-bg: #1e1e1e;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition:  0.3s, color 0.3s;
+}
